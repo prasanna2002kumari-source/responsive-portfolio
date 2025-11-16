@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Personal Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">My Portfolio</a >
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav id="mainNav" class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h1>Hi — I'm <span class="accent">Pattem Prasanna Kumari</span></h1>
+        <p class="lead">I build accessible, responsive websites with clean code and attention to UX.</p>
+        <p><a class="btn" href="#projects">View Projects</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a web developer who loves turning design into functional, responsive websites. I focus on semantic HTML, flexible CSS, and creating accessible experiences.</p>
+            <p>Use this template as a starting point — customize the copy, colors, and projects below.</p>
+          </div>
+          <div class="about-card">
+            <ul>
+              <li><strong>Location:</strong> Bangaluru</li>
+              <li><strong>Role:</strong> Frontend Developer</li>
+              <li><strong>Experience:</strong> Beginner — Intermediate</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <p class="muted">A few highlights — click to view source or live demos.</p>
+        <div class="projects-grid">
+          <article class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>Responsive portfolio built with HTML, CSS, and a little JS.</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="#">Live</a>
+              <a class="btn-sm ghost" href="#">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Landing Page</h3>
+            <p>Marketing landing page practice — hero, features, CTA.</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="#">Live</a>
+              <a class="btn-sm ghost" href="#">Source</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <h3>Form & Validation</h3>
+            <p>Sign-up form with front-end validation and accessible labels.</p>
+            <div class="card-actions">
+              <a class="btn-sm" href="#">Live</a>
+              <a class="btn-sm ghost" href="#">Source</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="skill-list">
+          <div class="skill">
+            <div class="skill-label">HTML</div>
+            <div class="skill-bar"><div style="--pct:95%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-label">CSS</div>
+            <div class="skill-bar"><div style="--pct:90%"></div></div>
+          </div>
+          <div class="skill">
+            <div class="skill-label">JavaScript</div>
+            <div class="skill-bar"><div style="--pct:75%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="muted">Send me a message — the form validates and shows feedback.</p>
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required minlength="2" />
+            <div class="error" id="err-name"></div>
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+            <div class="error" id="err-email"></div>
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required minlength="10"></textarea>
+            <div class="error" id="err-message"></div>
+          </div>
+          <div class="form-row">
+            <button type="submit" class="btn">Send Message</button>
+            <button type="reset" class="btn ghost">Reset</button>
+          </div>
+          <div id="formStatus" class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with semantic HTML & CSS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
